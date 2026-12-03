@@ -206,7 +206,7 @@
     <string name="floating_ball_pic_summary">当前图片：%s\n选择一个你喜欢的悬浮球图标吧，图片长宽比为1：1时效果更好哦</string>
     <string name="ball_appearance_title">悬浮球大小与透明度</string>
     <string name="ball_appearance_summary">当前大小：%1$d × %2$d dp，透明度：%3$d%%\n在此处可以调整悬浮球的长度和宽度，以及悬浮球的透明度</string>
-    <string name="ball_appearance_help">左右拖动可调整大小。dp 是屏幕尺寸单位，数值越大，悬浮球越大。透明度为 100% 时完全可见，调低会变淡。</string>
+    <string name="ball_appearance_help">左右拖动可调整大小。dp 是屏幕尺寸单位，数值越大，悬浮球越大。透明度为 100% 时完全可见，调低会变淡</string>
     <string name="ball_appearance_width">宽度：%1$d dp</string>
     <string name="ball_appearance_height">高度：%1$d dp</string>
     <string name="ball_appearance_opacity">透明度：%1$d%%</string>
