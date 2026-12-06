@@ -9,8 +9,8 @@ permalink: /docs/translation/apiconfig/
 
 API配置是萌译翻译功能中的核心步骤，一般来说选择完翻译模式，接下来就需要配置翻译API。针对不同的翻译模式，萌译分别支持不同的翻译API。
 
-**本地OCR识别+文本翻译：** 支持的API有（共12个）：
-- 2种本地AI翻译：ML Kit翻译、NLLB翻译；
+**本地OCR识别+文本翻译：** 支持的API有（共14个）：
+- 3种本地AI翻译：ML Kit翻译、NLLB翻译、LlamaCpp引擎；
 - 8种预置云端API：必应翻译、小牛翻译、聚合 AI 翻译、火山引擎、Azure翻译、DeepL翻译、百度翻译、腾讯云；
 - 3个自定义云端文本翻译API预留位。
 
@@ -34,11 +34,11 @@ API配置是萌译翻译功能中的核心步骤，一般来说选择完翻译�
 
 下面将根据不同的翻译API类别做一下详细的介绍。
 
-<img src="https://img.moetranslate.top/apiconfig_text_show.jpg"/>
+<img src="https://img.moetranslate.top/apiconfig_text_show_new.jpg"/>
 
 ### 1、本地AI翻译
 
-本地AI翻译有2种，分别是ML Kit翻译、NLLB翻译。
+本地AI翻译有3种，分别是ML Kit翻译、NLLB翻译、LlamaCpp引擎。
 
 这两种本地AI翻译无需配置API Key，下载模型后即可使用，具体流程如下图所示。
 
@@ -51,6 +51,13 @@ API配置是萌译翻译功能中的核心步骤，一般来说选择完翻译�
 和ML Kit的启用方法基本相同，点击【管理NLLB模型文件】，点击【开始下载】，等待下载完成后，在“API配置”页面中点击下图【绿色方框中的开关】，将其打开，即可使用NLLB翻译。只需在初次使用时下载一次，后续无需再次下载，直接启用即可。
 
 <img src="https://img.moetranslate.top/apiconfig_text_nllb.jpg"/>
+
+**LlamaCpp：**  
+相比较上面的两种本地AI翻译，LlamaCpp引擎的翻译质量要好很多。点击【管理LlamaCpp模型】，在下载页面点击【添加模型】，然后点击【从预设列表下载】按钮，再点击“HY-MT1.5-1.8B-Q4_K_M.gguf”旁边的蓝色下载图标即可开始下载模型，等待下载完成后，在“API配置”页面中点击下图【绿色方框中的开关】，将其打开，即可使用LlamaCpp引擎翻译。只需在初次使用时下载一次，后续无需再次下载，直接启用即可。
+
+<img src="https://img.moetranslate.top/llamacpp_step_1.jpg"/>
+
+<img src="https://img.moetranslate.top/llamacpp_step_2.jpg"/>
 
 ### 2、预置云端API
 
